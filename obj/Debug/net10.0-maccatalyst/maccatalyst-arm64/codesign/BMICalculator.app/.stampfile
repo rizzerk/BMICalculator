@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/razelkayearenas/RiderProjects/MauiApp1/BMICalculator/obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/razelkayearenas/RiderProjects/MauiApp1/BMICalculator/bin/Debug/net10.0-maccatalyst/maccatalyst-arm64/BMICalculator.app

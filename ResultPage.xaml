@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BMICalculator.ResultPage"
+             Title="Your Result">
+    <ContentPage.Content>
+        <VerticalStackLayout Padding="40" Spacing="16" VerticalOptions="Center">
+
+            <Label Text="Your BMI" FontSize="18" TextColor="Gray" HorizontalOptions="Center" />
+
+            <Label x:Name="BmiValueLabel" FontSize="72" FontAttributes="Bold" HorizontalOptions="Center" />
+
+            <Label x:Name="BmiCategoryLabel" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center" />
+
+            <Label x:Name="BmiDescriptionLabel" FontSize="15" TextColor="Gray"
+                   HorizontalOptions="Center" HorizontalTextAlignment="Center" />
+
+        </VerticalStackLayout>
+    </ContentPage.Content>
+</ContentPage>
